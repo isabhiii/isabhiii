@@ -1,5 +1,5 @@
 # Abhishek Kanani 
-### **Data Operations & AI Engineer**
+### **Data Analyst & AI Engineer**
 
 I architect production-ready automation systems, high-performance ETL pipelines, and Retrieval-Augmented Generation (RAG) frameworks. My work focuses on bridging the gap between raw data sources and scalable AI insights.
 
