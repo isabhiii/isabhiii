@@ -22,10 +22,4 @@ I architect production-ready automation systems, high-performance ETL pipelines,
     *Real-time computer vision system maintaining 30+ FPS for urban scene understanding.*
 
 ---
-
-### **Connect with me**
-*   **LinkedIn:** [linkedin.com/in/abhishekkanani](https://www.linkedin.com/in/abhishek-kanani/)
-*   **Email:** [abhishekkanani10@gmail.com](mailto:abhishekkanani10@gmail.com)
-
----
 *Electrical Engineering Graduate (M.Sc.) | Focused on Insights Automation & Scalable Data Systems*
